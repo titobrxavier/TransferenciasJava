@@ -1,15 +1,42 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        double initbalance = 0;          //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Welcome to the menu!");
+        Scanner sc = new Scanner(System.in);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        System.out.println("Hello, user. Plese type your full name here:");
+        String username = sc.nextLine();
+
+        System.out.println("Insert your account balance");
+        double balance = 0;
+
+        int menu = 0; // variable we'll be using to keep the option for the menu the user especifies
+        System.out.println("Welcome to the menu!");
+        System.out.println("Type 1 to check your acount balance.");
+        System.out.println("Type 2 to deposit funds.");
+        System.out.println("Type 3 to transfer funds.");
+        System.out.println("Type 4 to leave the program.");
+        menu = sc.nextInt();
+        while(menu != 4){
+            switch(menu){
+                case 1:
+                    System.out.println("Your current balance is $"+ balance +". ");
+                    break;
+
+                case 2:
+
+                    break;
+                case 3:
+
+                    break;
+            }
+            menu = sc.nextInt();
+
         }
+
+
+
+
     }
 }
