@@ -45,6 +45,8 @@ public class Main {
                     break;
                 case 3:
                     System.out.println("Type how much you want to transfer from your account.");
+                    balance -= sc.nextDouble();
+
                     break;
             }
 
