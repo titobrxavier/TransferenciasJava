@@ -9,31 +9,35 @@ public class Main {
         String username = sc.nextLine();
 
         System.out.println("Insert your account balance");
-        double balance = 0;
+        double balance = sc.nextDouble();
 
         int menu = 0; // variable we'll be using to keep the option for the menu the user especifies
         System.out.println("Welcome to the menu!");
-        System.out.println("Type 1 to check your acount balance.");
-        System.out.println("Type 2 to deposit funds.");
-        System.out.println("Type 3 to transfer funds.");
-        System.out.println("Type 4 to leave the program.");
-        menu = sc.nextInt();
+
         while(menu != 4){
+            System.out.println("Type 1 to check your account balance.");
+            System.out.println("Type 2 to deposit funds.");
+            System.out.println("Type 3 to transfer funds.");
+            System.out.println("Type 4 to leave the program.");
+            menu = sc.nextInt();
             switch(menu){
+
                 case 1:
                     System.out.println("Your current balance is $"+ balance +". ");
                     break;
 
                 case 2:
-
+                    System.out.println("Type how much you want to add to your account.");
+                    balance += sc.nextDouble();
                     break;
                 case 3:
-
+                    System.out.println("Type how much you want to transfer from your account.");
                     break;
             }
-            menu = sc.nextInt();
+
 
         }
+        System.out.println("Logging off now, " + username +". Until next time!");
 
 
 
