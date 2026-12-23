@@ -23,7 +23,7 @@ public class Main {
         System.out.println("\n*****************************");
 
         String menus = """
-              **
+              ** Select your operation **
                  - Type 1 to check your account balance.
                  - Type 2 to deposit funds.
                  - Type 3 to transfer funds.
