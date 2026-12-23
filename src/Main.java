@@ -36,15 +36,15 @@ public class Main {
             switch(menu){
 
                 case 1:
-                    System.out.println("Your current balance is $"+ balance +". ");
+                    System.out.println("\nYour current balance is $"+ balance +". ");
                     break;
 
                 case 2:
-                    System.out.println("Type how much you want to add to your account.");
+                    System.out.println("\nType how much you want to add to your account.");
                     balance += sc.nextDouble();
                     break;
                 case 3:
-                    System.out.println("Type how much you want to transfer from your account.");
+                    System.out.println("\nType how much you want to transfer from your account.");
                     balance -= sc.nextDouble();
 
                     break;
@@ -52,7 +52,7 @@ public class Main {
 
 
         }
-        System.out.println("Logging off now, " + username +". Until next time!");
+        System.out.println("\nLogging off now, " + username +". Until next time!");
 
 
 
