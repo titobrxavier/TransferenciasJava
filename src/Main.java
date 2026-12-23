@@ -31,7 +31,7 @@ public class Main {
               **
          """;
         while(menu != 4){
-            System.out.println(menus);
+            System.out.println("\n"+ menus);
             menu = sc.nextInt();
             switch(menu){
 
