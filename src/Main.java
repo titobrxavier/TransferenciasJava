@@ -7,18 +7,29 @@ public class Main {
 
         System.out.println("Hello, user. Plese type your full name here:");
         String username = sc.nextLine();
+        System.out.println("Plese type your account type here:");
+        String account = sc.nextLine();
+
+
 
         System.out.println("Insert your account balance");
         double balance = sc.nextDouble();
 
         int menu = 0; // variable we'll be using to keep the option for the menu the user especifies
         System.out.println("Welcome to the menu!");
+        System.out.println("*****************************");
+        System.out.println("\nClient name: " + username);
+        System.out.println("Account type: "+ account);
+        System.out.println("\n*****************************");
+
 
         while(menu != 4){
-            System.out.println("Type 1 to check your account balance.");
-            System.out.println("Type 2 to deposit funds.");
-            System.out.println("Type 3 to transfer funds.");
-            System.out.println("Type 4 to leave the program.");
+            System.out.println("\nType 1 to check your account balance.");
+            System.out.println("\nType 2 to deposit funds.");
+            System.out.println("\nType 3 to transfer funds.");
+            System.out.println("\nType 4 to leave the program.");
+            System.out.println("\n*****************************");
+
             menu = sc.nextInt();
             switch(menu){
 
