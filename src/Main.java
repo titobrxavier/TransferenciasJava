@@ -23,12 +23,12 @@ public class Main {
         System.out.println("\n*****************************");
 
         String menus = """
-                **
-                   - Type 1 to check your account balance.
-                   - Type 2 to deposit funds.
-                   - Type 3 to transfer funds.
-                   - Type 4 to leave the program
-                **
+              **
+                 - Type 1 to check your account balance.
+                 - Type 2 to deposit funds.
+                 - Type 3 to transfer funds.
+                 - Type 4 to leave the program
+              **
          """;
         while(menu != 4){
             System.out.println(menus);
