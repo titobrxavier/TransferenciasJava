@@ -22,14 +22,16 @@ public class Main {
         System.out.println("Account type: "+ account);
         System.out.println("\n*****************************");
 
-
+        String menus = """
+                **
+                   - Type 1 to check your account balance.
+                   - Type 2 to deposit funds.
+                   - Type 3 to transfer funds.
+                   - Type 4 to leave the program
+                **
+         """;
         while(menu != 4){
-            System.out.println("\nType 1 to check your account balance.");
-            System.out.println("\nType 2 to deposit funds.");
-            System.out.println("\nType 3 to transfer funds.");
-            System.out.println("\nType 4 to leave the program.");
-            System.out.println("\n*****************************");
-
+            System.out.println(menus);
             menu = sc.nextInt();
             switch(menu){
 
